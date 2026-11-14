@@ -1,0 +1,33 @@
+{
+  "source_csv_sha256": "3bb24bd1b7cb566684d82eb9f2968d882ec04b7b77ab309cf443b8be65b9d900",
+  "files": {
+    "README.md": {
+      "bytes": 4358,
+      "sha256": "86ffd220560b949fc30542429c29c97d2bd3fd51633d66ca1e8bf83d1e1debd7"
+    },
+    "flashinfer-pr9493-int4-fp8-tpep-h100-h20-20261115.png": {
+      "bytes": 765019,
+      "sha256": "3489162d70906c0699a85c72a4ed031bb0886ae7f0bc8e2f09131777fc462595"
+    },
+    "flashinfer-pr9493-mxfp4-bf16-tpep-h100-h20-20261115.png": {
+      "bytes": 745820,
+      "sha256": "665c2088d1376b2cd4e02199ea7658ce0d63546042b84e2ba942c0c9ae370380"
+    },
+    "flashinfer-pr9493-mxfp4-fp8-humming-premma-tpep-h100-h20-20261115.png": {
+      "bytes": 802169,
+      "sha256": "f886f4057f428efa225bb2a528a507a0641d8d5b497ea9ad41604e8030ac480c"
+    },
+    "flashinfer-pr9493-selected-policy-summary-20261115.json": {
+      "bytes": 36218,
+      "sha256": "282874a16c696043d21a4d76d610bc0c1fbce26272e5106e49b244eae0a1cfcc"
+    },
+    "flashinfer-pr9493-selected-policy-tpep-h100-h20-20261115.csv": {
+      "bytes": 236926,
+      "sha256": "ed83f3c3110cb124c8428928839a470dc8cce2f2326c2a8ac433b57c3c80fd85"
+    },
+    "flashinfer-pr9493-tpep-routing-fixtures-20261115.json": {
+      "bytes": 164235,
+      "sha256": "de53e8ef09a761c284faa8e5f48a32cf616301a04dd7ebfaf1a75c3004662c1e"
+    }
+  }
+}
