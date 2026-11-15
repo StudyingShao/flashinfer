@@ -1,0 +1,1457 @@
+{
+  "scope": "Synthetic benchmark inputs, not production routing traces. Balanced M is the main benchmark; skewed M is a separate sensitivity check. Both are historical measurements, not a rerun of the current PR.",
+  "results": {
+    "balanced": {
+      "h100": {
+        "int4_fp8": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0142639213680447,
+              "min_speedup": 0.9466403162055336,
+              "max_speedup": 1.0431765726298459,
+              "below_1_count": 4
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.1036311199013318,
+              "min_speedup": 1.0017167381974248,
+              "max_speedup": 1.2973572352615044,
+              "below_1_count": 0
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0531121202375653,
+              "min_speedup": 1.0090613638867467,
+              "max_speedup": 1.123253903040263,
+              "below_1_count": 0
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0275734800141807,
+                "min_speedup": 1.0103971365263338,
+                "max_speedup": 1.0431765726298459,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.023499941577122,
+                "min_speedup": 1.0021911598035511,
+                "max_speedup": 1.0402530644523527,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0266791837873313,
+                "min_speedup": 1.0150390305147663,
+                "max_speedup": 1.0411622276029056,
+                "below_1_count": 0
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0177008146475577,
+                "min_speedup": 0.9997112925843438,
+                "max_speedup": 1.0381440754654896,
+                "below_1_count": 1
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0356626982870396,
+                "min_speedup": 1.0017167381974248,
+                "max_speedup": 1.1127225291589933,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0240113058960774,
+                "min_speedup": 1.0090613638867467,
+                "max_speedup": 1.042779028626568,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.002516668976412,
+                "min_speedup": 0.9466403162055336,
+                "max_speedup": 1.0370199249205891,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.1335952370176952,
+                "min_speedup": 1.0321831588381472,
+                "max_speedup": 1.1939879759519039,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0535448373778116,
+                "min_speedup": 1.0333130910037303,
+                "max_speedup": 1.0707867864665261,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.009437181762174,
+                "min_speedup": 0.9864310954063604,
+                "max_speedup": 1.034456740442656,
+                "below_1_count": 1
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.2346150970384002,
+                "min_speedup": 1.1673735577142337,
+                "max_speedup": 1.2973572352615044,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.1104676537712395,
+                "min_speedup": 1.0810016906170752,
+                "max_speedup": 1.123253903040263,
+                "below_1_count": 0
+              }
+            }
+          }
+        },
+        "mxfp4_bf16": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.039744591242337,
+              "min_speedup": 1.022328666175387,
+              "max_speedup": 1.0633025456183824,
+              "below_1_count": 0
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.1062683506340834,
+              "min_speedup": 1.0188229744073594,
+              "max_speedup": 1.2362355356476296,
+              "below_1_count": 0
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.068367752692532,
+              "min_speedup": 1.024512924008383,
+              "max_speedup": 1.135052456525756,
+              "below_1_count": 0
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.039899378690704,
+                "min_speedup": 1.0229138819935077,
+                "max_speedup": 1.0512918222696441,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0313054717773467,
+                "min_speedup": 1.0188229744073594,
+                "max_speedup": 1.044800111825552,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0367719572377734,
+                "min_speedup": 1.024512924008383,
+                "max_speedup": 1.04860974166831,
+                "below_1_count": 0
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0415069442488902,
+                "min_speedup": 1.024171956508076,
+                "max_speedup": 1.0610361958836054,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0569418297415447,
+                "min_speedup": 1.0287411971830986,
+                "max_speedup": 1.0871665133394663,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0469906541439138,
+                "min_speedup": 1.0263117858544124,
+                "max_speedup": 1.063970761612827,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0408699153095793,
+                "min_speedup": 1.022328666175387,
+                "max_speedup": 1.0633025456183824,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.1397011040755147,
+                "min_speedup": 1.0930576070901035,
+                "max_speedup": 1.1877537019038362,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0805761408902812,
+                "min_speedup": 1.0549825595381284,
+                "max_speedup": 1.1035062170942085,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0367086795416405,
+                "min_speedup": 1.0248945771990827,
+                "max_speedup": 1.0540510502722926,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.2056259139058678,
+                "min_speedup": 1.1449838614057042,
+                "max_speedup": 1.2362355356476296,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.1107125084877474,
+                "min_speedup": 1.0771873952396915,
+                "max_speedup": 1.135052456525756,
+                "below_1_count": 0
+              }
+            }
+          }
+        },
+        "mxfp4_fp8_humming_premma": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0110901231827167,
+              "min_speedup": 0.9696707105719238,
+              "max_speedup": 1.033715844951968,
+              "below_1_count": 5
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0235358965902972,
+              "min_speedup": 0.9544814641013607,
+              "max_speedup": 1.2319693638749025,
+              "below_1_count": 12
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0147688575212335,
+              "min_speedup": 0.9784244402139424,
+              "max_speedup": 1.0799787278318573,
+              "below_1_count": 6
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.008123989768207,
+                "min_speedup": 0.989580511764812,
+                "max_speedup": 1.0236467001730245,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0492218131215898,
+                "min_speedup": 0.9921441774491683,
+                "max_speedup": 1.2319693638749025,
+                "below_1_count": 1
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0217088512273789,
+                "min_speedup": 0.9895493141737426,
+                "max_speedup": 1.0799787278318573,
+                "below_1_count": 1
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0169871367232235,
+                "min_speedup": 1.0041687721071249,
+                "max_speedup": 1.033715844951968,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0454206407045885,
+                "min_speedup": 1.0008437394532568,
+                "max_speedup": 1.0698660207402921,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0257931082849407,
+                "min_speedup": 1.0058385513623287,
+                "max_speedup": 1.0408543820986609,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0112642627657313,
+                "min_speedup": 0.9989233062779527,
+                "max_speedup": 1.0252469408816158,
+                "below_1_count": 1
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0037085875753302,
+                "min_speedup": 0.9544814641013607,
+                "max_speedup": 1.0499432463110103,
+                "below_1_count": 3
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0086441188397137,
+                "min_speedup": 0.9883648532959763,
+                "max_speedup": 1.0226212811578663,
+                "below_1_count": 2
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0080113049298962,
+                "min_speedup": 0.9696707105719238,
+                "max_speedup": 1.0327038231229848,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 0.9968878262870835,
+                "min_speedup": 0.9924610894941632,
+                "max_speedup": 1.0045626530158025,
+                "below_1_count": 8
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0030986109819844,
+                "min_speedup": 0.9784244402139424,
+                "max_speedup": 1.0192420135013025,
+                "below_1_count": 3
+              }
+            }
+          }
+        }
+      },
+      "h20": {
+        "int4_fp8": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0000182117262157,
+              "min_speedup": 0.9942943609961962,
+              "max_speedup": 1.0068147103748089,
+              "below_1_count": 19
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0313157426663826,
+              "min_speedup": 0.8610606739453392,
+              "max_speedup": 1.094626168224299,
+              "below_1_count": 5
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0144541148168635,
+              "min_speedup": 0.9490976682490925,
+              "max_speedup": 1.0474025235875863,
+              "below_1_count": 5
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 0.9969006219488212,
+                "min_speedup": 0.9942943609961962,
+                "max_speedup": 0.9987383433900164,
+                "below_1_count": 9
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0018453712178423,
+                "min_speedup": 0.9005657878897316,
+                "max_speedup": 1.0192295724687284,
+                "below_1_count": 2
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 0.998734370327819,
+                "min_speedup": 0.9632483616572254,
+                "max_speedup": 1.0069194278988478,
+                "below_1_count": 2
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 0.9996918653705954,
+                "min_speedup": 0.9966375252185609,
+                "max_speedup": 1.0026538987688098,
+                "below_1_count": 5
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0089800018558346,
+                "min_speedup": 0.8610606739453392,
+                "max_speedup": 1.039470661213987,
+                "below_1_count": 1
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0039286800668836,
+                "min_speedup": 0.9490976682490925,
+                "max_speedup": 1.0161481100539984,
+                "below_1_count": 1
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0012986829886654,
+                "min_speedup": 0.9990573818781665,
+                "max_speedup": 1.0053389200513618,
+                "below_1_count": 3
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0433998152164385,
+                "min_speedup": 0.9951931458743245,
+                "max_speedup": 1.074598942986764,
+                "below_1_count": 2
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0187983785060817,
+                "min_speedup": 0.9986218547168134,
+                "max_speedup": 1.0329851243556827,
+                "below_1_count": 2
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0021897730543619,
+                "min_speedup": 0.9995646641216259,
+                "max_speedup": 1.0068147103748089,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0725871227637944,
+                "min_speedup": 1.029150707552579,
+                "max_speedup": 1.094626168224299,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.036784581602227,
+                "min_speedup": 1.0174248799564378,
+                "max_speedup": 1.0474025235875863,
+                "below_1_count": 0
+              }
+            }
+          }
+        },
+        "mxfp4_bf16": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0015434794160043,
+              "min_speedup": 0.9859061123643786,
+              "max_speedup": 1.0156738441359712,
+              "below_1_count": 14
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0428596181699838,
+              "min_speedup": 0.9869309692200419,
+              "max_speedup": 1.4576819227307576,
+              "below_1_count": 1
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0183062990877372,
+              "min_speedup": 0.9936294877621241,
+              "max_speedup": 1.189428240496999,
+              "below_1_count": 1
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0025390127188891,
+                "min_speedup": 0.99927388654621,
+                "max_speedup": 1.0071185358586934,
+                "below_1_count": 1
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0079684964597597,
+                "min_speedup": 1.0000410492180125,
+                "max_speedup": 1.0105649103747962,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0044285856409,
+                "min_speedup": 1.0003144519245888,
+                "max_speedup": 1.0075553384123037,
+                "below_1_count": 0
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 0.9995725344547125,
+                "min_speedup": 0.9979371023903306,
+                "max_speedup": 1.0032982394827659,
+                "below_1_count": 8
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0194094869627242,
+                "min_speedup": 1.0070371269109442,
+                "max_speedup": 1.0304973529192454,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0064087685281182,
+                "min_speedup": 1.0006473714023683,
+                "max_speedup": 1.0101065282709643,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.004892395577489,
+                "min_speedup": 0.9997842409596962,
+                "max_speedup": 1.0156738441359712,
+                "below_1_count": 1
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.084247598758235,
+                "min_speedup": 1.0280731603572948,
+                "max_speedup": 1.4576819227307576,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0367871434127942,
+                "min_speedup": 1.0129952456418385,
+                "max_speedup": 1.189428240496999,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 0.999180789001805,
+                "min_speedup": 0.9859061123643786,
+                "max_speedup": 1.0047295235604377,
+                "below_1_count": 4
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0616449668020125,
+                "min_speedup": 0.9869309692200419,
+                "max_speedup": 1.0936,
+                "below_1_count": 1
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0259605030596413,
+                "min_speedup": 0.9936294877621241,
+                "max_speedup": 1.0426356589147288,
+                "below_1_count": 1
+              }
+            }
+          }
+        },
+        "mxfp4_fp8_humming_premma": {
+          "reference_only": true,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0,
+              "min_speedup": 1.0,
+              "max_speedup": 1.0,
+              "below_1_count": 0
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0,
+              "min_speedup": 1.0,
+              "max_speedup": 1.0,
+              "below_1_count": 0
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0,
+              "min_speedup": 1.0,
+              "max_speedup": 1.0,
+              "below_1_count": 0
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "varm": {
+      "h100": {
+        "int4_fp8": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0164757569836351,
+              "min_speedup": 0.9605841485892528,
+              "max_speedup": 1.0923333890095208,
+              "below_1_count": 4
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.1062320985858016,
+              "min_speedup": 0.9851274787535409,
+              "max_speedup": 1.26856057477909,
+              "below_1_count": 1
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0557201533323075,
+              "min_speedup": 1.0094667807242657,
+              "max_speedup": 1.1412153534139562,
+              "below_1_count": 0
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0226410730755437,
+                "min_speedup": 0.9978933429637658,
+                "max_speedup": 1.0424140221779343,
+                "below_1_count": 1
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.035985494755124,
+                "min_speedup": 0.9851274787535409,
+                "max_speedup": 1.0648589226823013,
+                "below_1_count": 1
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0273703929084763,
+                "min_speedup": 1.0103590291750504,
+                "max_speedup": 1.0448700866089273,
+                "below_1_count": 0
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0251659949185876,
+                "min_speedup": 1.0047033285094065,
+                "max_speedup": 1.0923333890095208,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0371244069135912,
+                "min_speedup": 1.0104751215862329,
+                "max_speedup": 1.062143170838823,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0293804186264692,
+                "min_speedup": 1.0094667807242657,
+                "max_speedup": 1.079963081053868,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0067074247977517,
+                "min_speedup": 0.9605841485892528,
+                "max_speedup": 1.0483299837305007,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.1278153323952012,
+                "min_speedup": 1.0370981605638645,
+                "max_speedup": 1.1906052393857272,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0537655619156634,
+                "min_speedup": 1.0269684000703523,
+                "max_speedup": 1.103509373571102,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0115035357428614,
+                "min_speedup": 0.9749895207489171,
+                "max_speedup": 1.0308734939759037,
+                "below_1_count": 1
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.2358407165396412,
+                "min_speedup": 1.1674450850178792,
+                "max_speedup": 1.26856057477909,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.1146750973844008,
+                "min_speedup": 1.0795049082373025,
+                "max_speedup": 1.1412153534139562,
+                "below_1_count": 0
+              }
+            }
+          }
+        },
+        "mxfp4_bf16": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0353739350158542,
+              "min_speedup": 1.0165889256695757,
+              "max_speedup": 1.0613345953620446,
+              "below_1_count": 0
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.1071836441559708,
+              "min_speedup": 1.0082450313669673,
+              "max_speedup": 1.2436267071320182,
+              "below_1_count": 0
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0658258797660438,
+              "min_speedup": 1.0215956484281785,
+              "max_speedup": 1.126472959966704,
+              "below_1_count": 0
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0365826833209189,
+                "min_speedup": 1.0245023423529933,
+                "max_speedup": 1.0476769313884386,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0310131955546404,
+                "min_speedup": 1.0082450313669673,
+                "max_speedup": 1.0542953396967996,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0346399997050213,
+                "min_speedup": 1.0215956484281785,
+                "max_speedup": 1.0424797402065475,
+                "below_1_count": 0
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.038376490064186,
+                "min_speedup": 1.0272479564032697,
+                "max_speedup": 1.0502935637531847,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.058630244274944,
+                "min_speedup": 1.020617290449369,
+                "max_speedup": 1.0891237058384031,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0457333006541247,
+                "min_speedup": 1.0242808145495044,
+                "max_speedup": 1.0537808748447635,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.034057948510938,
+                "min_speedup": 1.0222995693469412,
+                "max_speedup": 1.0613345953620446,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.137556452358884,
+                "min_speedup": 1.0853284223449968,
+                "max_speedup": 1.1975217310893285,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.075018398329412,
+                "min_speedup": 1.0504629629629627,
+                "max_speedup": 1.0946287883144517,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0324885335284406,
+                "min_speedup": 1.0165889256695757,
+                "max_speedup": 1.0544709690471372,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.2103115201596755,
+                "min_speedup": 1.1218898849146475,
+                "max_speedup": 1.2436267071320182,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.1094786407278958,
+                "min_speedup": 1.0678577282412718,
+                "max_speedup": 1.126472959966704,
+                "below_1_count": 0
+              }
+            }
+          }
+        },
+        "mxfp4_fp8_humming_premma": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.022671506900973,
+              "min_speedup": 0.98256320836966,
+              "max_speedup": 1.0936084923168288,
+              "below_1_count": 7
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0302091037277048,
+              "min_speedup": 0.9782497002911457,
+              "max_speedup": 1.2799460128219546,
+              "below_1_count": 10
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.025129945112957,
+              "min_speedup": 0.9888323951334665,
+              "max_speedup": 1.1632198894034078,
+              "below_1_count": 8
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0117505806493674,
+                "min_speedup": 0.9877847988608046,
+                "max_speedup": 1.0462051444903144,
+                "below_1_count": 3
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0343464999207932,
+                "min_speedup": 0.9902433765463711,
+                "max_speedup": 1.1330409356725148,
+                "below_1_count": 2
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.019221758082584,
+                "min_speedup": 0.9898591875760563,
+                "max_speedup": 1.0638253452235376,
+                "below_1_count": 3
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0274053753109451,
+                "min_speedup": 0.9867377570679691,
+                "max_speedup": 1.0936084923168288,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.039275972114638,
+                "min_speedup": 0.9782497002911457,
+                "max_speedup": 1.0876866867508495,
+                "below_1_count": 2
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0320850019615386,
+                "min_speedup": 0.9894992526158446,
+                "max_speedup": 1.0910606914693726,
+                "below_1_count": 2
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.031658649120325,
+                "min_speedup": 1.0015926384710672,
+                "max_speedup": 1.0876752380238401,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0471839416277655,
+                "min_speedup": 0.978337360634194,
+                "max_speedup": 1.2799460128219546,
+                "below_1_count": 3
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0383869145034987,
+                "min_speedup": 0.9922220071444913,
+                "max_speedup": 1.1632198894034078,
+                "below_1_count": 1
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.01998387205324,
+                "min_speedup": 0.98256320836966,
+                "max_speedup": 1.0566399057229137,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0006486729363842,
+                "min_speedup": 0.9960663991818112,
+                "max_speedup": 1.005373936408419,
+                "below_1_count": 3
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0110492693072237,
+                "min_speedup": 0.9888323951334665,
+                "max_speedup": 1.031981294324528,
+                "below_1_count": 2
+              }
+            }
+          }
+        }
+      },
+      "h20": {
+        "int4_fp8": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0000826796635587,
+              "min_speedup": 0.994388962931858,
+              "max_speedup": 1.0079272758605833,
+              "below_1_count": 19
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0377019074848686,
+              "min_speedup": 0.9963500958560684,
+              "max_speedup": 1.1107447670365695,
+              "below_1_count": 3
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0159779935297149,
+              "min_speedup": 0.9955274026835584,
+              "max_speedup": 1.0402476780185759,
+              "below_1_count": 3
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 0.9972052893017486,
+                "min_speedup": 0.994388962931858,
+                "max_speedup": 1.0003536244841587,
+                "below_1_count": 8
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0135666604374105,
+                "min_speedup": 0.9973158327339977,
+                "max_speedup": 1.0195119701093225,
+                "below_1_count": 1
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.003129881570163,
+                "min_speedup": 0.9993678568371333,
+                "max_speedup": 1.007758001436667,
+                "below_1_count": 1
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0001193189104727,
+                "min_speedup": 0.9973389632952873,
+                "max_speedup": 1.0067037953795377,
+                "below_1_count": 6
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0403982832640815,
+                "min_speedup": 1.0018033670181765,
+                "max_speedup": 1.1107447670365695,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0151150745994872,
+                "min_speedup": 1.0002205204282106,
+                "max_speedup": 1.037419990152634,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0016668629312617,
+                "min_speedup": 0.9973243615555791,
+                "max_speedup": 1.005600056709435,
+                "below_1_count": 2
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.038055836020722,
+                "min_speedup": 0.9963500958560684,
+                "max_speedup": 1.074194403925209,
+                "below_1_count": 2
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0157776575537425,
+                "min_speedup": 0.9955274026835584,
+                "max_speedup": 1.0309768779732273,
+                "below_1_count": 2
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0013454454276123,
+                "min_speedup": 0.9990210474791972,
+                "max_speedup": 1.0079272758605833,
+                "below_1_count": 3
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.059297145860279,
+                "min_speedup": 1.0180318038007403,
+                "max_speedup": 1.0770764119601328,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0300684929899333,
+                "min_speedup": 1.0082268510414845,
+                "max_speedup": 1.0402476780185759,
+                "below_1_count": 0
+              }
+            }
+          }
+        },
+        "mxfp4_bf16": {
+          "reference_only": false,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0007024035849101,
+              "min_speedup": 0.9822046189891775,
+              "max_speedup": 1.018636632338757,
+              "below_1_count": 17
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0326943197572513,
+              "min_speedup": 0.9978163361661944,
+              "max_speedup": 1.095956547978274,
+              "below_1_count": 1
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.013634919340907,
+              "min_speedup": 0.9989600538325076,
+              "max_speedup": 1.0417995346031197,
+              "below_1_count": 2
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0011504427301112,
+                "min_speedup": 0.9956158633874282,
+                "max_speedup": 1.0082612272862128,
+                "below_1_count": 4
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0059040163609725,
+                "min_speedup": 0.9978163361661944,
+                "max_speedup": 1.0100291387138307,
+                "below_1_count": 1
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.002680881928633,
+                "min_speedup": 0.9989600538325076,
+                "max_speedup": 1.006968893904737,
+                "below_1_count": 2
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 0.9997121360964125,
+                "min_speedup": 0.9965717894356987,
+                "max_speedup": 1.002086521073863,
+                "below_1_count": 6
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0184210819137811,
+                "min_speedup": 1.0049786050143992,
+                "max_speedup": 1.0287890200016738,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.006364476882733,
+                "min_speedup": 1.00190379562127,
+                "max_speedup": 1.0129459491707433,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0044869394500577,
+                "min_speedup": 1.0004361003903097,
+                "max_speedup": 1.018636632338757,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0447499987445337,
+                "min_speedup": 1.0112933458294284,
+                "max_speedup": 1.0846311377815878,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.020001007307626,
+                "min_speedup": 1.005237014694081,
+                "max_speedup": 1.0382825010240941,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 0.9974730469134515,
+                "min_speedup": 0.9822046189891775,
+                "max_speedup": 1.0017265097727839,
+                "below_1_count": 7
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.062651477846288,
+                "min_speedup": 1.012465881777814,
+                "max_speedup": 1.095956547978274,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0256699226924169,
+                "min_speedup": 1.0042442078045792,
+                "max_speedup": 1.0417995346031197,
+                "below_1_count": 0
+              }
+            }
+          }
+        },
+        "mxfp4_fp8_humming_premma": {
+          "reference_only": true,
+          "stages": {
+            "fc1": {
+              "count": 36,
+              "geomean_speedup": 1.0,
+              "min_speedup": 1.0,
+              "max_speedup": 1.0,
+              "below_1_count": 0
+            },
+            "fc2": {
+              "count": 36,
+              "geomean_speedup": 1.0,
+              "min_speedup": 1.0,
+              "max_speedup": 1.0,
+              "below_1_count": 0
+            },
+            "total": {
+              "count": 36,
+              "geomean_speedup": 1.0,
+              "min_speedup": 1.0,
+              "max_speedup": 1.0,
+              "below_1_count": 0
+            }
+          },
+          "by_tp": {
+            "1": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            },
+            "2": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            },
+            "4": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            },
+            "8": {
+              "fc1": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "fc2": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              },
+              "total": {
+                "count": 9,
+                "geomean_speedup": 1.0,
+                "min_speedup": 1.0,
+                "max_speedup": 1.0,
+                "below_1_count": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
